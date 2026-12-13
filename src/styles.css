@@ -1,6 +1,7 @@
 @import "tailwindcss";
+
 @theme {
-  --color-page: #202936;
+  --color-page: #131a24;
   --color-surface: #202936;
   --color-raised: #2c394b;
   --color-edge: #8798ad;
@@ -9,15 +10,20 @@
   --color-brand: #3399ff;
   --color-accent: #ff80ab;
 }
+
 @layer base {
   body {
     margin: 0;
     background-color: var(--color-page);
     color: var(--color-ink);
-    font-family: Arial, sans-serif;
+    font-family: var(--font-body);
+  }
+
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 4px;
   }
 }
-
 
 @theme {
   --font-display: "Bricolage Grotesque", Arial, sans-serif;
