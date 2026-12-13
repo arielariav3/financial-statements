@@ -1,10 +1,5 @@
 import { TanStackDevtools } from '@tanstack/react-devtools'
-import {
-  createRootRoute,
-  HeadContent,
-  Link,
-  Scripts,
-} from '@tanstack/react-router'
+import { HeadContent, Link, Scripts, createRootRoute } from "@tanstack/react-router"
 import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools'
 
 import appCss from '../styles.css?url'
@@ -26,9 +21,9 @@ export const Route = createRootRoute({
         links: [
           { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
       {
-        rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap',
-      },
+  rel: "stylesheet",
+  href: "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=IBM+Plex+Sans:wght@400;600;700&display=swap",
+},
       {
         rel: 'stylesheet',
         href: appCss,
@@ -46,7 +41,6 @@ function RootDocument({ children }: { children: React.ReactNode }) {
       </head>
 
       <body>
-        <div className="min-h-screen bg-page text-ink">
 
           <header className="border-b border-edge">
             <div className="max-w-4xl mx-auto px-6 py-4 flex flex-wrap gap-6 items-center justify-between">
@@ -75,9 +69,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
             </div>
           </header>
 
-          <main className="max-w-4xl mx-auto px-6 py-12">
-            {children}
-          </main>
+          <main className="max-w-4xl mx-auto px-6 py-12">{children}</main>
 
 <footer className="border-t border-edge mt-16">
   <div className="max-w-4xl mx-auto px-6 py-8 text-ink-soft">
@@ -87,7 +79,6 @@ function RootDocument({ children }: { children: React.ReactNode }) {
   </div>
 </footer>
 
-</div>
 
         <TanStackDevtools
           config={{
