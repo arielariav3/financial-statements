@@ -1,21 +1,14 @@
 import { createFileRoute } from '@tanstack/react-router'
 
-export const Route = createFileRoute('/')({
-  component: Home,
-})
+export const Route = createFileRoute('/')({ component: Home,})
 
 function Home() {
   return (
     <div>
-      <header className="border-b border-edge pb-6 mb-8">
-        <h1 className="font-display text-4xl leading-tight">
-          Welcome to Kissena Baked Goods
-        </h1>
-        <p className="mt-2 text-lg text-ink-soft">
-          Financial statements
-        </p>
-      </header>
-      <p className="mt-6 text-lg text-ink-soft max-w-2xl">
+<header className="border-b border-edge pb-6 mb-8">    <h1 className="font-display text-4xl leading-tight">Welcome to Kissena Baked Goods</h1>
+    <p className="mt-2 text-lg text-ink-soft">Financial statements</p>
+  </header>
+  <p className="mt-6 text-lg text-ink-soft max-w-2xl">
   Kissena Baked Goods is a bakery in{" "}
   <a href="https://en.wikipedia.org/wiki/Astoria,_Queens"
     target="_blank" rel="noopener noreferrer" className="text-brand underline hover:text-ink">
@@ -28,6 +21,11 @@ function Home() {
   and opened in January 20X5. It has three ovens, four delivery vans,
   and 14 staff members.
 </p>
+<img src="/bakery.svg"
+  alt="Illustration of seven bread loaves on three cooling shelves"
+  width={1000} height={500}
+  className="mt-8 w-full max-w-2xl rounded-md border border-edge"
+/>
 <h2 className="font-display text-2xl mt-10 mb-3">What we bake</h2>
 <ul className="list-disc pl-6 space-y-2 text-ink-soft">
   <li>Sourdough, semolina, and rye loaves</li>
@@ -49,6 +47,6 @@ function Home() {
   In 20X5, net sales were $1,500,000 and net income was $230,000.
   These illustrative financial statements describe the year ended December 31, 20X5.
 </p>
-    </div>
-  )
+</div>
+    )
 }
