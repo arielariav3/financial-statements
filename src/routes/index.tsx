@@ -32,6 +32,14 @@ function Home() {
   <li>Cheesecake, black and white cookies, and sheet cakes</li>
   <li>Seasonal orders, including hot cross buns and tsoureki</li>
 </ul>
+<h2 className="font-display text-2xl mt-10 mb-3">How a wholesale order is completed</h2>
+<ol className="list-decimal pl-6 space-y-2 text-ink-soft">
+  <li>A customer places a wholesale order.</li>
+  <li>The manager prepares a bake sheet.</li>
+  <li>Bakers prepare and bake the ordered goods.</li>
+  <li>Drivers deliver the goods to the customer.</li>
+  <li>The accountant records the credit sale and accounts receivable.</li>
+</ol>
     </div>
   )
 }
