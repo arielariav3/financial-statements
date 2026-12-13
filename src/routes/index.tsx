@@ -40,6 +40,11 @@ function Home() {
   <li>Drivers deliver the goods to the customer.</li>
   <li>The accountant records the credit sale and accounts receivable.</li>
 </ol>
+<h2 className="font-display text-2xl mt-10 mb-3">The year in brief</h2>
+<p className="mt-6 text-lg text-ink-soft max-w-2xl">
+  In 20X5, net sales were $1,500,000 and net income was $230,000.
+  These illustrative financial statements describe the year ended December 31, 20X5.
+</p>
     </div>
   )
 }
