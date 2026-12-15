@@ -10,11 +10,27 @@ function Home() {
   </header>
   <p className="mt-6 text-lg text-ink-soft max-w-2xl">
   Kissena Baked Goods is a bakery in{" "}
-  <a href="https://db-sales-rho.vercel.app/"
-    target="_blank" rel="noopener noreferrer" className="text-brand underline hover:text-ink">
-    Astoria, Queens, New York
-  </a>. It sells a wholesale line and accepts custom cake orders, including weddings.{" "}
-  <span>(The location link opens a new tab.)</span>
+  <a
+  href="https://en.wikipedia.org/wiki/Astoria,_Queens"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="text-brand underline hover:text-ink"
+>
+  Astoria, Queens, New York
+</a>
+. It sells a wholesale line and accepts custom cake orders, including weddings.{" "}
+<span>(The location link opens a new tab.)</span>
+
+<p className="mt-4">
+  <a
+    href="https://db-sales-rho.vercel.app/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-brand underline hover:text-ink"
+  >
+    Daily Sales Register
+  </a>
+</p>
 </p>
 <p className="mt-6 text-lg text-ink-soft max-w-2xl">
   Kissena Baked Goods Inc. incorporated in New York State in late 20X4
